@@ -1,0 +1,15 @@
+{
+  "voice_file": "/Users/sakanishidaisuke/Documents/海外向けチャンネルチーム/talking-avatar-pipeline/voice/voiceover.wav",
+  "intermediate_file": "/Users/sakanishidaisuke/Documents/海外向けチャンネルチーム/talking-avatar-pipeline/voice/voiceover.aiff",
+  "voice": "Alex",
+  "language": "en-US",
+  "gender": "male",
+  "speaking_speed_wpm": 150,
+  "duration_sec": 34.0,
+  "status": "placeholder_silence",
+  "notes": [
+    "macOS say returned a zero-duration audio file in this environment.",
+    "A silent WAV placeholder was generated so subtitles, timing, scene planning, and downstream render jobs remain usable.",
+    "Replace voice/voiceover.wav with a real TTS export before publishing."
+  ]
+}

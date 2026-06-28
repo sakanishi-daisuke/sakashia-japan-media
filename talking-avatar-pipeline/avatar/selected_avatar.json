@@ -1,0 +1,9 @@
+{
+  "avatar_mode": "anime_avatar_mode",
+  "source": "/Users/sakanishidaisuke/Documents/海外向けチャンネルチーム/character-system/references/anime_references/sakashia_anime_reference_2026-06-19.png",
+  "selected_avatar": "/Users/sakanishidaisuke/Documents/海外向けチャンネルチーム/talking-avatar-pipeline/avatar/selected_avatar.png",
+  "character_bible": "/Users/sakanishidaisuke/Documents/海外向けチャンネルチーム/character-system/docs/character_bible.md",
+  "consistency_checklist": "/Users/sakanishidaisuke/Documents/海外向けチャンネルチーム/character-system/docs/consistency_checklist.md",
+  "status": "selected",
+  "notes": "MVP anime mode uses the approved anime reference image."
+}

@@ -1,0 +1,40 @@
+{
+  "platform": "shorts_reels_tiktok",
+  "aspect_ratio": "9:16",
+  "resolution": {
+    "width": 1080,
+    "height": 1920
+  },
+  "fps": 30,
+  "min_duration_sec": 30,
+  "max_duration_sec": 60,
+  "output_format": "mp4",
+  "operation_mode": "simple_talking_avatar",
+  "avatar_mode": "anime_avatar_mode",
+  "speaking_speed_wpm": 150,
+  "voice_style": {
+    "language": "en-US",
+    "gender": "male",
+    "preferred_macos_voice": "Alex",
+    "tone": "calm, friendly, trustworthy",
+    "pace": "standard to slightly slow"
+  },
+  "subtitle_style": {
+    "language": "en",
+    "max_chars_per_line": 34,
+    "max_lines": 2,
+    "font_size": 54,
+    "position": "lower_third",
+    "safe_bottom_margin": 260,
+    "text_color": "#FFFFFF",
+    "box_color": "#000000",
+    "box_opacity": 0.62
+  },
+  "rendering": {
+    "background_color": "#F4F1EC",
+    "accent_color": "#C83A2D",
+    "text_color": "#1C1C1C",
+    "simple_mode_avatar_scale": 0.82,
+    "scene_support_avatar_scale": 0.68
+  }
+}

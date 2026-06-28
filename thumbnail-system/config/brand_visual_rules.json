@@ -1,0 +1,38 @@
+{
+  "project_name": "Sakashia Japan",
+  "tagline": "Real Life in Japan",
+  "character_name": "Sakashia",
+  "role": "Your Japanese Friend",
+  "primary_colors": ["White", "Black", "Navy", "Warm Beige"],
+  "accent_colors": ["Red", "Gold", "Light Blue"],
+  "visual_tone": [
+    "simple",
+    "readable",
+    "trustworthy",
+    "friendly",
+    "real Japanese daily life",
+    "not flashy",
+    "not tourist-ad style"
+  ],
+  "forbidden_styles": [
+    "neon-heavy design",
+    "cheap clickbait thumbnail",
+    "host style",
+    "idol style",
+    "exaggerated shock face",
+    "too much text",
+    "foreigners are worse framing",
+    "political or religious provocation",
+    "cluttered background",
+    "tiny unreadable text"
+  ],
+  "character_consistency_rules": [
+    "Japanese male in his 40s",
+    "black side-swept hair",
+    "calm trustworthy face",
+    "dark smart casual clothing",
+    "same Sakashia identity as Character Bible",
+    "no over-beautification",
+    "no VTuber drift"
+  ]
+}

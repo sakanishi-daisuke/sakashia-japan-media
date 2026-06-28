@@ -1,0 +1,10 @@
+{
+  "video_id": "SJ_001_train_silence_demo",
+  "title": "Why Japanese people never talk on trains",
+  "output": "/Users/sakanishidaisuke/Documents/海外向けチャンネルチーム/demo-video/output/SJ_001_train_silence_demo.mp4",
+  "format": "1080x1920 mp4",
+  "duration_target": "30 seconds demo",
+  "voice": "/Users/sakanishidaisuke/Documents/海外向けチャンネルチーム/demo-video/assets/voiceover.aiff",
+  "subtitles": "/Users/sakanishidaisuke/Documents/海外向けチャンネルチーム/demo-video/assets/subtitles.srt",
+  "note": "Demo meets the lower end of the 30-60 second production target. Scene caption bands are burned into the video; SRT is kept as a separate review asset."
+}

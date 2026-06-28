@@ -1,0 +1,76 @@
+{
+  "cues": [
+    {
+      "index": 1,
+      "start": 0.0,
+      "end": 4.25,
+      "text": "In Japan, trains can be packed, but still surprisingly quiet.",
+      "wrapped_text": "In Japan, trains can be packed,\nbut still surprisingly quiet.",
+      "section": "hook"
+    },
+    {
+      "index": 2,
+      "start": 4.25,
+      "end": 8.925,
+      "text": "People usually avoid phone calls, loud conversations, and music without earphones.",
+      "wrapped_text": "People usually avoid phone calls,\nloud conversations, and music with",
+      "section": "body"
+    },
+    {
+      "index": 3,
+      "start": 8.925,
+      "end": 13.6,
+      "text": "Even during rush hour, many train cars stay calm and quiet.",
+      "wrapped_text": "Even during rush hour, many train\ncars stay calm and quiet.",
+      "section": "body"
+    },
+    {
+      "index": 4,
+      "start": 13.6,
+      "end": 15.725,
+      "text": "The train is shared space.",
+      "wrapped_text": "The train is shared space.",
+      "section": "body"
+    },
+    {
+      "index": 5,
+      "start": 15.725,
+      "end": 19.55,
+      "text": "Many people are commuting, tired, or trying to rest.",
+      "wrapped_text": "Many people are commuting, tired,\nor trying to rest.",
+      "section": "body"
+    },
+    {
+      "index": 6,
+      "start": 19.55,
+      "end": 24.225,
+      "text": "Being quiet is a simple way to respect people around you.",
+      "wrapped_text": "Being quiet is a simple way to\nrespect people around you.",
+      "section": "body"
+    },
+    {
+      "index": 7,
+      "start": 24.225,
+      "end": 27.625,
+      "text": "It is not that Japanese people never talk.",
+      "wrapped_text": "It is not that Japanese people\nnever talk.",
+      "section": "closing"
+    },
+    {
+      "index": 8,
+      "start": 27.625,
+      "end": 31.025,
+      "text": "It is that public space has different manners.",
+      "wrapped_text": "It is that public space has\ndifferent manners.",
+      "section": "closing"
+    },
+    {
+      "index": 9,
+      "start": 31.025,
+      "end": 34.0,
+      "text": "Follow for more real life in Japan.",
+      "wrapped_text": "Follow for more real life in\nJapan.",
+      "section": "cta"
+    }
+  ]
+}

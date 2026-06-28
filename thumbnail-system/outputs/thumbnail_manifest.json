@@ -1,0 +1,33 @@
+{
+  "created_at": "2026-06-19T20:00:34",
+  "project": "Sakashia Japan",
+  "system": "Thumbnail System v1.0",
+  "topic": "Why Japanese people never talk on trains",
+  "key_message": "Japan is quieter than you think",
+  "category": "Life in Japan",
+  "template": "Template C",
+  "recommended_copy": "NO TALKING ON TRAINS",
+  "platform": "all",
+  "outputs": {
+    "thumbnail_prompt": "/Users/sakanishidaisuke/Documents/海外向けチャンネルチーム/thumbnail-system/prompts/thumbnail_prompt.md",
+    "thumbnail_copy": "/Users/sakanishidaisuke/Documents/海外向けチャンネルチーム/thumbnail-system/copy/thumbnail_copy.txt",
+    "thumbnail_layout": "/Users/sakanishidaisuke/Documents/海外向けチャンネルチーム/thumbnail-system/layouts/thumbnail_layout.md",
+    "thumbnail_design_spec": "/Users/sakanishidaisuke/Documents/海外向けチャンネルチーム/thumbnail-system/outputs/thumbnail_design_spec.md",
+    "thumbnail_quality_check": "/Users/sakanishidaisuke/Documents/海外向けチャンネルチーム/thumbnail-system/reports/thumbnail_quality_check.md",
+    "output_thumbnail": "/Users/sakanishidaisuke/Documents/海外向けチャンネルチーム/thumbnail-system/outputs/output_thumbnail.png",
+    "youtube_shorts_cover": "/Users/sakanishidaisuke/Documents/海外向けチャンネルチーム/thumbnail-system/platform_versions/youtube_shorts_cover.png",
+    "instagram_reels_cover": "/Users/sakanishidaisuke/Documents/海外向けチャンネルチーム/thumbnail-system/platform_versions/instagram_reels_cover.png",
+    "tiktok_cover": "/Users/sakanishidaisuke/Documents/海外向けチャンネルチーム/thumbnail-system/platform_versions/tiktok_cover.png"
+  },
+  "linked_systems": {
+    "content_pipeline": "/Users/sakanishidaisuke/Documents/海外向けチャンネルチーム/content-pipeline",
+    "character_system": "/Users/sakanishidaisuke/Documents/海外向けチャンネルチーム/character-system",
+    "talking_avatar_pipeline": "/Users/sakanishidaisuke/Documents/海外向けチャンネルチーム/talking-avatar-pipeline"
+  },
+  "manual_review_required": [
+    "Check Sakashia identity consistency",
+    "Check text readability on phone",
+    "Check platform UI safe zones",
+    "Check that copy matches video content"
+  ]
+}

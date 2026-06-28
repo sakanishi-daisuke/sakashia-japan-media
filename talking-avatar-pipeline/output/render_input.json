@@ -1,0 +1,67 @@
+{
+  "title": "Why Japanese people never talk on trains",
+  "duration_sec": 34.0,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "subtitle_style": {
+    "language": "en",
+    "max_chars_per_line": 34,
+    "max_lines": 2,
+    "font_size": 54,
+    "position": "lower_third",
+    "safe_bottom_margin": 260,
+    "text_color": "#FFFFFF",
+    "box_color": "#000000",
+    "box_opacity": 0.62
+  },
+  "rendering": {
+    "background_color": "#F4F1EC",
+    "accent_color": "#C83A2D",
+    "text_color": "#1C1C1C",
+    "simple_mode_avatar_scale": 0.82,
+    "scene_support_avatar_scale": 0.68
+  },
+  "cues_file": "/Users/sakanishidaisuke/Documents/海外向けチャンネルチーム/talking-avatar-pipeline/subtitles/subtitle_cues.json",
+  "avatar_file": "/Users/sakanishidaisuke/Documents/海外向けチャンネルチーム/talking-avatar-pipeline/avatar/selected_avatar.png",
+  "audio_file": "/Users/sakanishidaisuke/Documents/海外向けチャンネルチーム/talking-avatar-pipeline/voice/voiceover.wav",
+  "brand": {
+    "project_name": "Sakashia Japan",
+    "tagline": "Real Life in Japan",
+    "character_name": "Sakashia",
+    "role": "Your Japanese Friend",
+    "tone_of_voice": [
+      "calm",
+      "friendly",
+      "sincere",
+      "trustworthy",
+      "natural",
+      "not pushy"
+    ],
+    "visual_style": {
+      "default_clothing": "dark smart casual",
+      "default_expression": "calm slight smile",
+      "default_background": "clean Japanese daily-life or neutral warm background",
+      "avoid": [
+        "host style",
+        "idol style",
+        "strong VTuber look",
+        "flashy colors",
+        "luxury CEO style",
+        "over-beautification",
+        "different person identity"
+      ]
+    },
+    "avatar_consistency_rules": [
+      "Japanese male in his 40s",
+      "black medium-short side-swept hair",
+      "volume on top and shorter sides",
+      "calm dark brown eyes",
+      "oval to slightly long face",
+      "natural skin texture",
+      "clean and trustworthy atmosphere",
+      "dark or neutral smart casual clothing"
+    ],
+    "content_positioning": "A Japanese friend explaining real life in Japan to overseas viewers."
+  }
+}

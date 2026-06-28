@@ -1,0 +1,7 @@
+interface:
+  display_name: "Sakashia Global Media"
+  short_description: "Run Sakashia Japan global media workflows"
+  default_prompt: "Use $sakashia-global-media to complete this Sakashia Japan media task end to end."
+
+policy:
+  allow_implicit_invocation: true

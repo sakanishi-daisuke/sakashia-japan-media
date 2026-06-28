@@ -1,0 +1,39 @@
+{
+  "default_resolution": {
+    "width": 1080,
+    "height": 1920
+  },
+  "aspect_ratio": "9:16",
+  "platform": "all",
+  "text_min_words": 3,
+  "text_max_words": 6,
+  "brand_colors": {
+    "white": "#FFFFFF",
+    "black": "#111111",
+    "navy": "#111827",
+    "warm_beige": "#F4EFE7",
+    "red": "#C83A2D",
+    "gold": "#D6A84F",
+    "light_blue": "#A9D6E8"
+  },
+  "font_style": {
+    "primary": "bold sans-serif",
+    "fallback": "system bold",
+    "case": "uppercase for main copy"
+  },
+  "safe_zone": {
+    "top_margin": 130,
+    "bottom_ui_margin": 310,
+    "side_margin": 72,
+    "center_focus_width": 840,
+    "center_focus_height": 1320
+  },
+  "character_position": "right",
+  "background_style": "real Japanese daily-life, clean, not touristy",
+  "template_type": "Template A",
+  "platform_safe_notes": {
+    "youtube_shorts": "Keep key text in upper and middle zones. Avoid lower 280px.",
+    "instagram_reels": "Avoid top username area and lower caption controls.",
+    "tiktok": "Avoid right-side action icons and lower caption area."
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "title": "Why Japanese people never talk on trains",
+  "source_file": "/Users/sakanishidaisuke/Documents/海外向けチャンネルチーム/talking-avatar-pipeline/input/sample_script.md",
+  "narration": "In Japan, trains can be packed, but still surprisingly quiet. People usually avoid phone calls, loud conversations, and music without earphones. Even during rush hour, many train cars stay calm and quiet. The train is shared space. Many people are commuting, tired, or trying to rest. Being quiet is a simple way to respect people around you. It is not that Japanese people never talk. It is that public space has different manners. Follow for more real life in Japan.",
+  "word_count": 80,
+  "estimated_duration_sec": 34.0,
+  "segments": [
+    {
+      "index": 1,
+      "section": "hook",
+      "text": "In Japan, trains can be packed, but still surprisingly quiet.",
+      "word_count": 10
+    },
+    {
+      "index": 2,
+      "section": "body",
+      "text": "People usually avoid phone calls, loud conversations, and music without earphones.",
+      "word_count": 11
+    },
+    {
+      "index": 3,
+      "section": "body",
+      "text": "Even during rush hour, many train cars stay calm and quiet.",
+      "word_count": 11
+    },
+    {
+      "index": 4,
+      "section": "body",
+      "text": "The train is shared space.",
+      "word_count": 5
+    },
+    {
+      "index": 5,
+      "section": "body",
+      "text": "Many people are commuting, tired, or trying to rest.",
+      "word_count": 9
+    },
+    {
+      "index": 6,
+      "section": "body",
+      "text": "Being quiet is a simple way to respect people around you.",
+      "word_count": 11
+    },
+    {
+      "index": 7,
+      "section": "closing",
+      "text": "It is not that Japanese people never talk.",
+      "word_count": 8
+    },
+    {
+      "index": 8,
+      "section": "closing",
+      "text": "It is that public space has different manners.",
+      "word_count": 8
+    },
+    {
+      "index": 9,
+      "section": "cta",
+      "text": "Follow for more real life in Japan.",
+      "word_count": 7
+    }
+  ],
+  "optimization_notes": [
+    "Long sentences were split into narration-friendly chunks.",
+    "Subtitle cues are generated from optimized narration segments.",
+    "Manual review is still required before publishing."
+  ]
+}

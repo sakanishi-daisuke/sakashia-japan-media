@@ -1,0 +1,58 @@
+{
+  "created_at": "2026-06-19T19:39:25",
+  "project": "Sakashia Japan",
+  "pipeline": "Talking Avatar Pipeline v1.0",
+  "mode": "simple",
+  "input_script": "/Users/sakanishidaisuke/Documents/海外向けチャンネルチーム/talking-avatar-pipeline/input/sample_script.md",
+  "title": "Why Japanese people never talk on trains",
+  "duration_sec": 34.0,
+  "resolution": {
+    "width": 1080,
+    "height": 1920
+  },
+  "voice": {
+    "voice_file": "/Users/sakanishidaisuke/Documents/海外向けチャンネルチーム/talking-avatar-pipeline/voice/voiceover.wav",
+    "intermediate_file": "/Users/sakanishidaisuke/Documents/海外向けチャンネルチーム/talking-avatar-pipeline/voice/voiceover.aiff",
+    "voice": "Alex",
+    "language": "en-US",
+    "gender": "male",
+    "speaking_speed_wpm": 150,
+    "duration_sec": 34.0,
+    "status": "placeholder_silence",
+    "notes": [
+      "macOS say returned a zero-duration audio file in this environment.",
+      "A silent WAV placeholder was generated so subtitles, timing, scene planning, and downstream render jobs remain usable.",
+      "Replace voice/voiceover.wav with a real TTS export before publishing."
+    ]
+  },
+  "avatar": {
+    "avatar_mode": "anime_avatar_mode",
+    "source": "/Users/sakanishidaisuke/Documents/海外向けチャンネルチーム/character-system/references/anime_references/sakashia_anime_reference_2026-06-19.png",
+    "selected_avatar": "/Users/sakanishidaisuke/Documents/海外向けチャンネルチーム/talking-avatar-pipeline/avatar/selected_avatar.png",
+    "character_bible": "/Users/sakanishidaisuke/Documents/海外向けチャンネルチーム/character-system/docs/character_bible.md",
+    "consistency_checklist": "/Users/sakanishidaisuke/Documents/海外向けチャンネルチーム/character-system/docs/consistency_checklist.md",
+    "status": "selected",
+    "notes": "MVP anime mode uses the approved anime reference image."
+  },
+  "subtitles": {
+    "srt": "/Users/sakanishidaisuke/Documents/海外向けチャンネルチーム/talking-avatar-pipeline/subtitles/subtitles.srt",
+    "ass": "/Users/sakanishidaisuke/Documents/海外向けチャンネルチーム/talking-avatar-pipeline/subtitles/subtitles_ass.ass",
+    "cues_json": "/Users/sakanishidaisuke/Documents/海外向けチャンネルチーム/talking-avatar-pipeline/subtitles/subtitle_cues.json"
+  },
+  "videos": {
+    "avatar_talking_video": "/Users/sakanishidaisuke/Documents/海外向けチャンネルチーム/talking-avatar-pipeline/output/avatar_talking_video.mp4",
+    "subtitles_burned_video": "/Users/sakanishidaisuke/Documents/海外向けチャンネルチーム/talking-avatar-pipeline/subtitles/subtitles_burned_video.mp4",
+    "subtitles_preview": "/Users/sakanishidaisuke/Documents/海外向けチャンネルチーム/talking-avatar-pipeline/subtitles/subtitles_preview.mp4",
+    "final_video": "/Users/sakanishidaisuke/Documents/海外向けチャンネルチーム/talking-avatar-pipeline/output/final_video.mp4",
+    "render_status": "needs_external_renderer",
+    "external_render_job": "/Users/sakanishidaisuke/Documents/海外向けチャンネルチーム/talking-avatar-pipeline/output/external_render_job.json",
+    "render_error": "utableTrack(withMediaType: .audio, preferredTrackID: kCMPersistentTrackID_Invalid)\n191 |         try compAudio?.insertTimeRange(CMTimeRange(start: .zero, duration: min(audioAsset.duration, duration)), of: audioTrack, at: .zero)\n    |                                                                                           `- warning: 'duration' was deprecated in macOS 13.0: Use load(.duration) instead [#DeprecatedDeclaration]\n192 |     }\n193 | \n\n/Users/sakanishidaisuke/Documents/海外向けチャンネルチーム/talking-avatar-pipeline/tools/render_vertical_video.swift:200:14: warning: 'exportAsynchronously(completionHandler:)' was deprecated in macOS 15.0 [#DeprecatedDeclaration]\n198 |     exporter.outputFileType = .mov\n199 |     let semaphore = DispatchSemaphore(value: 0)\n200 |     exporter.exportAsynchronously {\n    |              `- warning: 'exportAsynchronously(completionHandler:)' was deprecated in macOS 15.0 [#DeprecatedDeclaration]\n201 |         semaphore.signal()\n202 |     }\n\n/Users/sakanishidaisuke/Documents/海外向けチャンネルチーム/talking-avatar-pipeline/tools/render_vertical_video.swift:204:17: warning: 'status' was deprecated in macOS 15.0: Use states(updateInterval:) instead [#DeprecatedDeclaration]\n202 |     }\n203 |     semaphore.wait()\n204 |     if exporter.status != .completed {\n    |                 `- warning: 'status' was deprecated in macOS 15.0: Use states(updateInterval:) instead [#DeprecatedDeclaration]\n205 |         throw exporter.error ?? NSError(domain: \"Render\", code: 6, userInfo: [NSLocalizedDescriptionKey: \"Export failed\"])\n206 |     }\n\nsysctlbyname for kern.hv_vmm_present failed with status -1kIOSurfaceMethodSetCoreVideoBridgedKeys failed: 10000003\nrender failed: Error Domain=AVFoundationErrorDomain Code=-11800 \"The operation could not be completed\" UserInfo={NSLocalizedFailureReason=An unknown error occurred (-12903), NSLocalizedDescription=The operation could not be completed, NSUnderlyingError=0xb5873e460 {Error Domain=NSOSStatusErrorDomain Code=-12903 \"(null)\"}}"
+  },
+  "scene_plan": "/Users/sakanishidaisuke/Documents/海外向けチャンネルチーム/talking-avatar-pipeline/scenes/scene_plan.md",
+  "production_report": "/Users/sakanishidaisuke/Documents/海外向けチャンネルチーム/talking-avatar-pipeline/reports/production_report.md",
+  "known_mvp_limitations": [
+    "MVP uses static avatar rendering rather than AI lip-sync.",
+    "B-roll insertion is planned in scene_plan.md but not auto-inserted.",
+    "Manual review is required before publishing."
+  ]
+}

@@ -1,0 +1,11 @@
+file '/Users/sakanishidaisuke/Documents/海外向けチャンネルチーム/demo-video/frames/scene_01.png'
+duration 4.8
+file '/Users/sakanishidaisuke/Documents/海外向けチャンネルチーム/demo-video/frames/scene_02.png'
+duration 5.0
+file '/Users/sakanishidaisuke/Documents/海外向けチャンネルチーム/demo-video/frames/scene_03.png'
+duration 5.0
+file '/Users/sakanishidaisuke/Documents/海外向けチャンネルチーム/demo-video/frames/scene_04.png'
+duration 5.0
+file '/Users/sakanishidaisuke/Documents/海外向けチャンネルチーム/demo-video/frames/scene_05.png'
+duration 5.2
+file '/Users/sakanishidaisuke/Documents/海外向けチャンネルチーム/demo-video/frames/scene_05.png'

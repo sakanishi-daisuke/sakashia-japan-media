@@ -1,0 +1,39 @@
+{
+  "project_name": "Sakashia Japan",
+  "tagline": "Real Life in Japan",
+  "character_name": "Sakashia",
+  "role": "Your Japanese Friend",
+  "tone_of_voice": [
+    "calm",
+    "friendly",
+    "sincere",
+    "trustworthy",
+    "natural",
+    "not pushy"
+  ],
+  "visual_style": {
+    "default_clothing": "dark smart casual",
+    "default_expression": "calm slight smile",
+    "default_background": "clean Japanese daily-life or neutral warm background",
+    "avoid": [
+      "host style",
+      "idol style",
+      "strong VTuber look",
+      "flashy colors",
+      "luxury CEO style",
+      "over-beautification",
+      "different person identity"
+    ]
+  },
+  "avatar_consistency_rules": [
+    "Japanese male in his 40s",
+    "black medium-short side-swept hair",
+    "volume on top and shorter sides",
+    "calm dark brown eyes",
+    "oval to slightly long face",
+    "natural skin texture",
+    "clean and trustworthy atmosphere",
+    "dark or neutral smart casual clothing"
+  ],
+  "content_positioning": "A Japanese friend explaining real life in Japan to overseas viewers."
+}

@@ -1,0 +1,30 @@
+.DS_Store
+**/.DS_Store
+
+# Local environment files
+.env
+.env.*
+
+# Dependency and build caches
+node_modules/
+.next/
+dist/
+build/
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Build logs and generated compiler caches
+*.log
+*.pcm
+*.swiftmodule
+talking-avatar-pipeline/logs/swift_module_cache/
+
+# Temporary render outputs
+talking-avatar-pipeline/output/tmp_silent_*
+
+# Editor and OS files
+.idea/
+.vscode/
+*.swp
