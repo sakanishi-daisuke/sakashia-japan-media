@@ -1,0 +1,50 @@
+{
+  "video_id": "SJ_001",
+  "title": "Why Japanese people never talk on trains",
+  "output": "/Users/sakanishidaisuke/Documents/海外向けチャンネルチーム/04_制作/renders/SJ_001/SJ_001_train_silence_stock_broll.mp4",
+  "voiceover": "/Users/sakanishidaisuke/Documents/海外向けチャンネルチーム/04_制作/free_stock_broll/SJ_001/selected/SJ_001_voiceover.aiff",
+  "license_review": {
+    "pexels": "Pexels license allows free use, modification, and social media posting; attribution is not required.",
+    "pixabay": "Pixabay Content License allows free use, modification, and no required attribution, subject to prohibited uses."
+  },
+  "sources": [
+    {
+      "provider": "Pexels",
+      "title": "Arrival on the subway, Japan",
+      "creator": "Hyeogjin HONG",
+      "source_url": "https://www.pexels.com/video/arrival-on-the-subway-japan-17371342/",
+      "local_file": "/Users/sakanishidaisuke/Documents/海外向けチャンネルチーム/04_制作/free_stock_broll/SJ_001/raw/pexels_17371342_arrival_on_subway_japan.mp4",
+      "usage": "subway arrival and platform context"
+    },
+    {
+      "provider": "Pixabay",
+      "title": "Train, Platform, Train Station",
+      "creator": "魔理沙のズボラ飯",
+      "source_url": "https://pixabay.com/videos/search/japan%20train/",
+      "local_file": "/Users/sakanishidaisuke/Documents/海外向けチャンネルチーム/04_制作/free_stock_broll/SJ_001/raw/pixabay_66410_train_platform_station.mp4",
+      "usage": "station platform and shared-space context"
+    },
+    {
+      "provider": "Pixabay",
+      "title": "Japan train crossing",
+      "creator": "Pixabay contributor",
+      "source_url": "https://pixabay.com/videos/search/japan%20train/",
+      "local_file": "/Users/sakanishidaisuke/Documents/海外向けチャンネルチーム/04_制作/free_stock_broll/SJ_001/raw/pixabay_48588_japan_crossing_train.mp4",
+      "usage": "daily railway environment"
+    },
+    {
+      "provider": "Pixabay",
+      "title": "Mount Fuji, River, Railway Bridge",
+      "creator": "Kanenori",
+      "source_url": "https://pixabay.com/videos/search/japan%20train/",
+      "local_file": "/Users/sakanishidaisuke/Documents/海外向けチャンネルチーム/04_制作/free_stock_broll/SJ_001/raw/pixabay_205346_fuji_shinkansen_bridge.mp4",
+      "usage": "closing visual only"
+    }
+  ],
+  "checks": [
+    "Rendered 1080x1920 vertical MP4.",
+    "Used no source audio from stock clips.",
+    "Avoided close-up identifiable faces where possible through vertical crop.",
+    "Still requires human approval before public posting."
+  ]
+}

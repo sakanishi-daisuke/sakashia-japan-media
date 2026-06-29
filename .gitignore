@@ -23,6 +23,14 @@ talking-avatar-pipeline/logs/swift_module_cache/
 
 # Temporary render outputs
 talking-avatar-pipeline/output/tmp_silent_*
+04_制作/free_stock_broll/**/raw/
+04_制作/free_stock_broll/**/selected/
+04_制作/free_stock_broll/**/proxies/
+04_制作/renders/**/*.mp4
+04_制作/renders/**/*.mov
+04_制作/renders/**/*.aiff
+04_制作/renders/**/*.wav
+04_制作/renders/**/*.jpg
 
 # Editor and OS files
 .idea/

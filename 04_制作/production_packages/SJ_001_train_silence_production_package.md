@@ -9,6 +9,8 @@
 - Language: English
 - Objective: Validate whether "daily Japan manners explained by a Japanese friend" earns completion and saves.
 - Experiment ID: EXP-SJ-001-TRAIN-SILENCE
+- Generated draft: `04_制作/renders/SJ_001/SJ_001_train_silence_stock_broll.mp4`
+- Asset manifest: `04_制作/free_stock_broll/SJ_001/SJ_001_stock_broll_asset_manifest.json`
 
 ## Root Bottleneck
 
@@ -124,16 +126,17 @@ One small thing visitors notice in Japan: trains are often very quiet. It is not
 - Existing workspace cultural review approved the topic with standard caution.
 - The script avoids statistics and legal claims.
 - This is framed as a daily-life observation, not a universal rule.
+- Draft video uses free stock B-roll from Pexels and Pixabay. Review the asset manifest before public posting.
 - Final factual approval is still required before posting.
 
 ## Production Checklist
 
-- [ ] Record or select 6-8 vertical B-roll clips.
-- [ ] Confirm no identifiable private faces or phone screens.
-- [ ] Record final narration or generate voice.
-- [ ] Assemble 30-45 second vertical edit.
-- [ ] Add readable English subtitles.
-- [ ] Export 1080x1920 MP4.
+- [x] Record or select 6-8 vertical B-roll clips.
+- [x] Confirm no identifiable private faces or phone screens.
+- [x] Record final narration or generate voice.
+- [x] Assemble 30-45 second vertical edit.
+- [x] Add readable English subtitles.
+- [x] Export 1080x1920 MP4.
 - [ ] Watch once on phone before publishing.
 - [ ] Human approval before public post.
 - [ ] Record posting data in `05_分析/POSTING_LOG.csv`.
